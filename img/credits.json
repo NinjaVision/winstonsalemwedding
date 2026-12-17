@@ -1,0 +1,44 @@
+{
+ "hero": {
+  "file": "Winston-Salem Skyline 2026 (clear skies ver).jpg",
+  "artist": "Candeadly",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Winston-Salem_Skyline_2026_(clear_skies_ver).jpg"
+ },
+ "reynolda": {
+  "file": "Winston-Salem - Reynolda House 01.jpg",
+  "artist": "P. Hughes",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Winston-Salem_-_Reynolda_House_01.jpg"
+ },
+ "oldsalem": {
+  "file": "Old Salem October 2022 1.jpg",
+  "artist": "Michael Barera",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Old_Salem_October_2022_1.jpg"
+ },
+ "chairs": {
+  "file": "Chairs are neatly arranged in a garden for an outdoor wedding ceremony.jpg",
+  "artist": "Shixart1985",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Chairs_are_neatly_arranged_in_a_garden_for_an_outdoor_wedding_ceremony.jpg"
+ },
+ "flowers": {
+  "file": "Wedding-Flowers.jpg",
+  "artist": "Djmuenchen s4l",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Wedding-Flowers.jpg"
+ },
+ "bouquet": {
+  "file": "Beach Wedding Bouquet.jpg",
+  "artist": "Simple Maui Wedding",
+  "license": "CC BY 2.5",
+  "page": "https://commons.wikimedia.org/wiki/File:Beach_Wedding_Bouquet.jpg"
+ },
+ "videographer": {
+  "file": "WeddingVideographer Wikipedia.jpg",
+  "artist": "ChrisFigueroa Chris Fig Productions Wedding Videographer",
+  "license": "CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:WeddingVideographer_Wikipedia.jpg"
+ }
+}
